@@ -1,0 +1,92 @@
+<!DOCTYPE html>
+<html lang="id">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+<title>Kayu Nusantara</title>
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Bricolage+Grotesque:wght@500;700;800&family=Literata:wght@400;600&display=swap">
+<link rel="stylesheet" href="style.css">
+</head>
+<body>
+<header class="site-header">
+  <div class="header-inner">
+    <a class="brand" href="#beranda" aria-label="Kayu Nusantara - kembali ke atas">
+      <span class="brand-mark" aria-hidden="true">
+        <svg viewBox="0 0 32 32" role="img">
+          <path d="M16 28V13M16 20c-6 0-10-3-10-9 6 0 10 3 10 9Zm0-4c6 0 10-3 10-9-6 0-10 3-10 9Z"/>
+        </svg>
+      </span>
+      <span>
+        <strong>Kayu Nusantara</strong>
+        <small>Peta Kayu Indonesia</small>
+      </span>
+    </a>
+
+    <button class="menu-toggle" type="button" aria-expanded="false" aria-controls="main-nav" aria-label="Buka menu">
+      <span></span><span></span><span></span>
+    </button>
+
+    <nav class="main-nav" id="main-nav" aria-label="Navigasi utama">
+      <a class="nav-link active" href="#beranda">Beranda</a>
+      <a class="nav-link" href="#koleksi">Koleksi</a>
+      <a class="nav-link" href="#perbandingan">Perbandingan</a>
+      <button class="theme-toggle" id="theme-toggle" type="button" aria-label="Ganti tema">
+        <svg class="moon-icon" viewBox="0 0 24 24" aria-hidden="true">
+          <path d="M20 15.2A8.5 8.5 0 0 1 8.8 4a8.5 8.5 0 1 0 11.2 11.2Z"/>
+        </svg>
+        <svg class="sun-icon" viewBox="0 0 24 24" aria-hidden="true">
+          <circle cx="12" cy="12" r="3.5"/>
+          <path d="M12 2v3M12 19v3M2 12h3M19 12h3M4.9 4.9 7 7M17 17l2.1 2.1M19.1 4.9 17 7M7 17l-2.1 2.1"/>
+        </svg>
+      </button>
+    </nav>
+  </div>
+</header>
+
+<div class="wrap">
+<main id="beranda">
+<section class="hero" aria-labelledby="hero-title">
+  <div class="hero-copy">
+    <p class="eyebrow">Pusat informasi kayu Indonesia</p>
+    <h1 id="hero-title">Kenali kayu, pilih dengan tepat.</h1>
+    <p class="lead">Temukan kayu-kayu berdasarkan kegunaan dan anggaran, lalu bandingkan sifat, 
+    kekuatan, serta keawetannya dalam satu tempat.</p>
+    <div class="hero-actions">
+      <a class="hero-button primary" href="#koleksi">Lihat koleksi</a>
+      <a class="hero-button" href="#perbandingan">Bandingkan kayu</a>
+    </div>
+  </div>
+  <a class="hero-scroll" href="#koleksi" aria-label="Lihat koleksi kayu"></a>
+</section>
+
+<div class="filters">
+<div class="fg" id="fUse"><b>Kegunaan</b></div>
+<div class="fg" id="fBud"><b>Anggaran</b></div>
+</div>
+<p id="hasil" aria-live="polite"></p>
+<span id="koleksi" class="section-anchor"></span>
+<div class="rack" id="rack"></div>
+</main>
+
+<section class="panel" id="panel" aria-live="polite"></section>
+
+<h3 id="perbandingan">Bandingkan dua kayu</h3>
+<p class="empty" id="cmpHint">Pilih sebuah kayu, lalu tekan Bandingkan di panel detail. Ulangi untuk kayu kedua.</p>
+<div class="scroll" id="cmp"></div>
+
+</div>
+
+<footer class="site-footer">
+  <div class="footer-inner">
+    <div class="footer-brand">
+      <strong>Kayu Nusantara</strong>
+      <p>Mengenal ragam kayu lokal dan kegunaannya.</p>
+    </div>
+    <p class="footer-note">Kelas awet dan kelas kuat mengikuti klasifikasi Indonesia: kelas I paling baik, kelas V paling rendah. Angka kerapatan dan kelas merupakan perkiraan umum; nilai sebenarnya dapat berbeda menurut umur pohon, asal hutan, dan bagian batang.</p>
+  </div>
+</footer>
+
+<script src="script.js"></script>
+</body>
+</html>
